@@ -1,13 +1,28 @@
-// 1. Declare variables
-let name = "Alfred ngure";                     // string
-let age = 18;                                 // number
-let isStudent = true;                         // boolean
-let favoriteColors = ["blue", "teal", "grey"]; // array
-let today = new Date(13/7/2026);                       // Date object
+// Variable declarations
+let name = "Alfred Gakunju";
+let age = 22;
+const birthYear = 2004;
 
-// 2. Console.log each with a descriptive message
-console.log("Name:", name);
-console.log("Age:", age);
-console.log("Is a student?", isStudent);
-console.log("Favorite Colors:", favoriteColors.join(", "));
-console.log("Today's Date:", today.toDateString());
+// typeof
+console.log(typeof name);
+console.log(typeof age);
+console.log(typeof true);
+
+// let vs const
+let score = 100;
+score = 150;
+
+const PI = 3.14159;
+
+// Exercise
+let myName = "Alfred Gakunju";
+let myAge = 22;
+let isStudent = true;
+let favoriteColors = ["Blue", "Black", "White"];
+let today = new Date();
+
+console.log("Name:", myName);
+console.log("Age:", myAge);
+console.log("Student:", isStudent);
+console.log("Favorite Colors:", favoriteColors);
+console.log("Today's Date:", today);
